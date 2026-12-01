@@ -4,41 +4,44 @@
    p = capítulo principal | c = complementar | v = versículo-chave
    (o versículo é do capítulo principal, no formato "Livro 1:1 - texto")
    ===================================================================== */
+
 const MESES = {
-  "2026-11": {
-    nome: "Novembro",
+  "2026-12": {
+    nome: "Dezembro",
     dias: [
-      { p: "Salmo 1",             c: "Romanos 12",       v: "Salmo 1:2 - Antes, o seu prazer está na lei do Senhor." },
-      { p: "Mateus 6",            c: "Filipenses 4",     v: "Mateus 6:33 - Buscai primeiro o Reino de Deus e a sua justiça." },
-      { p: "João 15",             c: "Gálatas 5",        v: "João 15:5 - Eu sou a videira; vós sois os ramos." },
-      { p: "Isaías 40",           c: "Salmo 46",         v: "Isaías 40:31 - Os que esperam no Senhor renovarão as suas forças." },
-      { p: "Efésios 2",           c: "Tito 3",           v: "Efésios 2:8 - Pela graça sois salvos, por meio da fé." },
-      { p: "Provérbios 3",        c: "Tiago 1",          v: "Provérbios 3:5 - Confia no Senhor de todo o teu coração." },
-      { p: "Salmo 23",            c: "João 10",          v: "Salmo 23:1 - O Senhor é o meu pastor, nada me faltará." },
-      { p: "Romanos 8",           c: "Salmo 91",         v: "Romanos 8:28 - Todas as coisas cooperam para o bem dos que amam a Deus." },
-      { p: "Lucas 15",            c: "Miquéias 7",       v: "Lucas 15:7 - Há alegria no céu por um pecador que se arrepende." },
-      { p: "Hebreus 11",          c: "Juízes 6",         v: "Hebreus 11:1 - A fé é a certeza das coisas que se esperam." },
-      { p: "Mateus 11",           c: "Jeremias 29",      v: "Mateus 11:28 - Vinde a mim, todos os que estais cansados." },
-      { p: "1 Pedro 5",           c: "Salmo 55",         v: "1 Pedro 5:7 - Lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós." },
-      { p: "Isaías 53",           c: "João 19",          v: "Isaías 53:5 - Pelas suas feridas fomos sarados." },
-      { p: "Colossenses 3",       c: "Efésios 4",        v: "Colossenses 3:14 - Acima de tudo, revesti-vos do amor, que é o vínculo da perfeição." },
-      { p: "Salmo 139",           c: "Jeremias 1",       v: "Salmo 139:14 - Eu te louvo, porque de modo assombroso e maravilhoso fui formado." },
-      { p: "Tiago 4",             c: "Provérbios 16",    v: "Tiago 4:7 - Sujeitai-vos a Deus; resisti ao diabo, e ele fugirá de vós." },
-      { p: "Marcos 10",           c: "Filipenses 2",     v: "Marcos 10:45 - O Filho do Homem veio para servir e dar a sua vida em resgate de muitos." },
-      { p: "Apocalipse 21",       c: "Isaías 65",        v: "Apocalipse 21:4 - Deus enxugará dos olhos toda lágrima." },
-      { p: "João 3",              c: "Gênesis 22",       v: "João 3:16 - Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito." },
-      { p: "Salmo 37",            c: "Mateus 6",         v: "Salmo 37:5 - Entrega o teu caminho ao Senhor; confia nele." },
-      { p: "Romanos 5",           c: "Gênesis 15",       v: "Romanos 5:8 - Deus prova o seu amor para conosco em que Cristo morreu por nós." },
-      { p: "Hebreus 12",          c: "2 Timóteo 4",      v: "Hebreus 12:2 - Olhando firmemente para Jesus, autor e consumador da fé." },
-      { p: "Provérbios 18",       c: "Tiago 3",          v: "Provérbios 18:21 - A morte e a vida estão no poder da língua." },
-      { p: "João 8",              c: "Isaías 43",        v: "João 8:12 - Eu sou a luz do mundo." },
-      { p: "Salmo 100",           c: "Filipenses 4",     v: "Salmo 100:4 - Entrai pelas portas dele com ações de graças." },
-      { p: "Mateus 25",           c: "Apocalipse 22",    v: "Mateus 25:13 - Vigiai, pois não sabeis o dia nem a hora." },
-      { p: "Efésios 3",           c: "Colossenses 1",    v: "Efésios 3:20 - Deus é poderoso para fazer infinitamente mais do que pedimos ou pensamos." },
-      { p: "Romanos 15",          c: "Salmo 117",        v: "Romanos 15:13 - O Deus da esperança vos encha de toda alegria e paz." },
-      { p: "Isaías 26",           c: "1 Tessalonicenses 5", v: "Isaías 26:3 - Tu conservarás em perfeita paz aquele cuja mente está firme em ti." },
-      { p: "Salmo 150",           c: "Apocalipse 5",     v: "Salmo 150:6 - Todo ser que respira louve ao Senhor." }
+      { p: "Salmo 100", c: "Salmo 95", v: "Salmo 100:4 - Entrai por suas portas com ações de graças, e em seus átrios, com louvor." },
+      { p: "Provérbios 3", c: "Mateus 7", v: "Provérbios 3:5 - Confia no Senhor de todo o teu coração e não te estribes no teu próprio entendimento." },
+      { p: "Isaías 40", c: "Salmo 23", v: "Isaías 40:31 - Mas os que esperam no Senhor renovarão as suas forças." },
+      { p: "Filipenses 4", c: "Salmo 46", v: "Filipenses 4:13 - Posso todas as coisas naquele que me fortalece." },
+      { p: "Salmo 91", c: "Hebreus 11", v: "Salmo 91:1 - Aquele que habita no esconderijo do Altíssimo e descansa à sombra do Onipotente." },
+      { p: "João 1", c: "Salmo 8", v: "João 1:14 - E o Verbo se fez carne e habitou entre nós." },
+      { p: "Romanos 8", c: "Salmo 121", v: "Romanos 8:28 - Sabemos que todas as coisas cooperam para o bem daqueles que amam a Deus." },
+      { p: "Provérbios 4", c: "Colossenses 3", v: "Provérbios 4:23 - Acima de tudo o que guardares, guarda o teu coração." },
+      { p: "Mateus 5", c: "Tiago 1", v: "Mateus 5:16 - Assim brilhe também a vossa luz diante dos homens." },
+      { p: "Salmo 139", c: "Efésios 1", v: "Salmo 139:14 - Eu te louvo porque me fizeste de modo especial e admirável." },
+      { p: "Gálatas 5", c: "Provérbios 11", v: "Gálatas 5:22 - O fruto do Espírito é: amor, alegria, paz, longanimidade." },
+      { p: "Salmo 34", c: "1 Pedro 5", v: "Salmo 34:8 - Provai e vede que o Senhor é bom." },
+      { p: "João 15", c: "Salmo 63", v: "João 15:5 - Eu sou a videira, vós, os ramos." },
+      { p: "Provérbios 15", c: "Efésios 4", v: "Provérbios 15:1 - A resposta branda desvia o furor." },
+      { p: "Isaías 53", c: "Salmo 22", v: "Isaías 53:5 - Ele foi traspassado pelas nossas transgressões." },
+      { p: "Salmo 118", c: "1 Tessalonicenses 5", v: "Salmo 118:24 - Este é o dia que o Senhor fez; regozijemo-nos e alegremo-nos nele." },
+      { p: "Josué 1", c: "Salmo 18", v: "Josué 1:9 - Sê forte e corajoso; não temas, nem te espantes." },
+      { p: "2 Timóteo 1", c: "Provérbios 22", v: "2 Timóteo 1:7 - Deus não nos deu espírito de covardia, mas de poder, de amor e de moderação." },
+      { p: "Salmo 62", c: "Mateus 11", v: "Salmo 62:1 - Só em Deus a minha alma repousa." },
+      { p: "Isaías 9", c: "Mateus 1", v: "Isaías 9:6 - Porque um menino nos nasceu, um filho se nos deu." },
+      { p: "Lucas 1", c: "Miqueias 5", v: "Lucas 1:37 - Para Deus nada é impossível." },
+      { p: "Provérbios 18", c: "Hebreus 12", v: "Provérbios 18:10 - Torre forte é o nome do Senhor; a ela correrá o justo e estará seguro." },
+      { p: "Salmo 96", c: "Isaías 61", v: "Salmo 96:1 - Cantai ao Senhor um novo cântico." },
+      { p: "Lucas 2", c: "Salmo 98", v: "Lucas 2:11 - Hoje vos nasceu, na cidade de Davi, o Salvador, que é Cristo, o Senhor." },
+      { p: "Mateus 2", c: "João 3", v: "Mateus 2:2 - Vimos a sua estrela no Oriente e viemos adorá-lo." },
+      { p: "Colossenses 1", c: "Salmo 145", v: "Colossenses 1:17 - Ele é antes de todas as coisas, e nele tudo subsiste." },
+      { p: "Provérbios 16", c: "Salmo 103", v: "Provérbios 16:3 - Confia ao Senhor as tuas obras, e os teus desígnios serão estabelecidos." },
+      { p: "Salmo 90", c: "Eclesiastes 3", v: "Salmo 90:12 - Ensina-nos a contar os nossos dias, para que alcancemos coração sábio." },
+      { p: "Lamentações 3", c: "Salmo 136", v: "Lamentações 3:23 - As suas misericórdias são novas a cada manhã; grande é a tua fidelidade." },
+      { p: "Hebreus 13", c: "Salmo 105", v: "Hebreus 13:8 - Jesus Cristo é o mesmo, ontem, hoje e para sempre." },
+      { p: "Apocalipse 21", c: "Salmo 67", v: "Apocalipse 21:5 - Eis que faço novas todas as coisas." }
     ]
   }
 };
+
 /* ===================== FIM DA PARTE EDITÁVEL ====================== */
