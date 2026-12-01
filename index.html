@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <script>try{var t=localStorage.getItem("tema-plano");if(["classico","sobrio","ambar"].indexOf(t)>-1)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script>try{var t=localStorage.getItem("tema-plano");if(["classico","sobrio","ambar","pergaminho","madrugada","oliveira","advento","contraste","manha","rosa","mar","grafite"].indexOf(t)>-1)document.documentElement.dataset.theme=t}catch(e){}</script>
   <meta name="color-scheme" content="dark" />
   <title>Plano Bíblico</title>
   <meta name="theme-color" content="#0c0c0d" />
@@ -440,6 +440,174 @@ html[data-theme="ambar"] .dia.hoje { background: linear-gradient(90deg, rgba(217
 html[data-theme="ambar"] .dia.lido .cap-p { text-decoration: line-through; text-decoration-thickness: 1px; text-decoration-color: rgba(235,231,223,.35); }
 @keyframes flutua-ambar { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(8px) rotate(-1.5deg); } }
 
+/* ===== Novos temas: Pergaminho, Madrugada, Oliveira, Advento, Alto contraste =====
+    Todos compartilham o mesmo layout (baseado no Âmbar) e mudam só nas variáveis abaixo.
+    Para criar outro tema: copie um bloco de variáveis, troque o nome e adicione em
+    TEMAS, no <script> do <head>, no mapa TEMA_COR e no diálogo de temas. */
+html[data-theme="pergaminho"] {
+      --bg: #f3ead6; --surface: #fbf5e6; --rule: #d6c8a8;
+      --text: #2a2118; --muted: #6b5b45;
+      --accent: #8c4a1c; --accent-d: #6f3a14; --ink: #fbf5e6; --glow: 140,74,28;
+      --serif: 'Newsreader', Georgia, serif; --sans: 'Inter', system-ui, sans-serif;
+      color-scheme: light;
+    }
+html[data-theme="madrugada"] {
+      --bg: #0a0f1e; --surface: #121a31; --rule: #222c48;
+      --text: #e6eaf5; --muted: #8f9ab8;
+      --accent: #8fb4ff; --accent-d: #5f87dd; --ink: #0a0f1e; --glow: 143,180,255;
+      --serif: 'Newsreader', Georgia, serif; --sans: 'Inter', system-ui, sans-serif;
+      color-scheme: dark;
+    }
+html[data-theme="oliveira"] {
+      --bg: #11130c; --surface: #1a1d12; --rule: #2b2f1d;
+      --text: #ece9d8; --muted: #9b9d80;
+      --accent: #b9c76b; --accent-d: #92a145; --ink: #11130c; --glow: 185,199,107;
+      --serif: 'Lora', Georgia, serif; --sans: 'Inter', system-ui, sans-serif;
+      color-scheme: dark;
+    }
+html[data-theme="advento"] {
+      --bg: #130b1d; --surface: #1c1229; --rule: #32244a;
+      --text: #f0e9f8; --muted: #a091b8;
+      --accent: #e6b858; --accent-d: #c99230; --ink: #1d1204; --glow: 230,184,88;
+      --serif: 'Newsreader', Georgia, serif; --sans: 'Inter', system-ui, sans-serif;
+      color-scheme: dark;
+    }
+html[data-theme="contraste"] {
+      --bg: #000000; --surface: #0d0d0d; --rule: #7a7a7a;
+      --text: #ffffff; --muted: #d4d4d4;
+      --accent: #ffd60a; --accent-d: #e6c000; --ink: #000000; --glow: 255,214,10;
+      --serif: 'Newsreader', Georgia, serif; --sans: 'Inter', system-ui, sans-serif;
+      color-scheme: dark;
+    }
+
+html[data-theme="manha"] {
+      --bg: #f5f6fa; --surface: #ffffff; --rule: #d9dce6;
+      --text: #1b1f2e; --muted: #575e75;
+      --accent: #4338ca; --accent-d: #3730a3; --ink: #ffffff; --glow: 67,56,202;
+      --serif: 'Newsreader', Georgia, serif; --sans: 'Inter', system-ui, sans-serif;
+      color-scheme: light;
+    }
+html[data-theme="rosa"] {
+      --bg: #170d12; --surface: #22141b; --rule: #3a2230;
+      --text: #f5e9ee; --muted: #b095a2;
+      --accent: #f0a6bd; --accent-d: #d17c9a; --ink: #2a0e18; --glow: 240,166,189;
+      --serif: 'Lora', Georgia, serif; --sans: 'Inter', system-ui, sans-serif;
+      color-scheme: dark;
+    }
+html[data-theme="mar"] {
+      --bg: #08141a; --surface: #0f1f27; --rule: #1c3541;
+      --text: #e3f1f3; --muted: #86a5ad;
+      --accent: #5fd0d0; --accent-d: #35a7ab; --ink: #05191c; --glow: 95,208,208;
+      --serif: 'Newsreader', Georgia, serif; --sans: 'Inter', system-ui, sans-serif;
+      color-scheme: dark;
+    }
+html[data-theme="grafite"] {
+      --bg: #161719; --surface: #1f2124; --rule: #33363b;
+      --text: #eceef0; --muted: #9aa0a8;
+      --accent: #c9d1db; --accent-d: #a2acb8; --ink: #15171a; --glow: 201,209,219;
+      --serif: 'Newsreader', Georgia, serif; --sans: 'Inter', system-ui, sans-serif;
+      color-scheme: dark;
+    }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) * { box-sizing: border-box; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) [hidden] { display: none !important; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) { scroll-padding-top: 90px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) body { margin: 0; background-color: var(--bg); color: var(--text); font-family: var(--sans); -webkit-font-smoothing: antialiased;
+      background-image: radial-gradient(900px 420px at 50% -140px, rgba(var(--glow), .14), transparent 70%); background-repeat: no-repeat; }
+html:is([data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) body {
+      background-image:
+        radial-gradient(900px 420px at 50% -140px, rgba(var(--glow), .14), transparent 70%),
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+      background-repeat: no-repeat, repeat; }
+html[data-theme="contraste"] body { background-image: none; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) button { font: inherit; color: inherit; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .topo { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 84%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: calc(env(safe-area-inset-top, 0px) + 14px) 20px 0; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .topo-in { max-width: 640px; margin: 0 auto; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .topo-linha { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) h1 { margin: 0; display: flex; align-items: center; font-family: var(--serif); font-size: 1.5rem; font-weight: 500; letter-spacing: -.01em; color: var(--text); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) h1 i { display: none; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) #seletorMes { background: transparent; border: none; color: inherit; font: inherit; cursor: pointer; padding: 0 4px 0 0; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) #seletorMes option { background: var(--surface); color: var(--text); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .contagem { font-size: .75rem; color: var(--accent); white-space: nowrap; font-variant-numeric: tabular-nums; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .barra { height: 3px; border-radius: 3px; background: var(--rule); overflow: hidden; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .barra > div { height: 100%; width: 0; border-radius: 3px; background: linear-gradient(90deg, var(--accent-d), var(--accent)); box-shadow: 0 0 10px rgba(var(--glow), .4); transition: width .5s ease; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .topo-fim { height: 12px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) main { max-width: 640px; margin: 0 auto; padding: 20px 20px calc(env(safe-area-inset-bottom, 0px) + 110px); }
+
+@keyframes rise-novo { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes flutua-novo { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(8px) rotate(-1.5deg); } }
+@keyframes flash-novo { 0% { background: color-mix(in srgb, var(--accent) 22%, transparent); } 100% { background: transparent; } }
+@keyframes pop-novo { 0% { transform: scale(1); } 45% { transform: scale(1.2); } 100% { transform: scale(1); } }
+
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero { position: relative; overflow: hidden; padding: 28px 24px 24px; margin-bottom: 44px;
+      border: 1px solid color-mix(in srgb, var(--accent) 24%, var(--rule)); border-radius: 20px;
+      background: linear-gradient(155deg, color-mix(in srgb, var(--accent) 11%, var(--surface)) 0%, var(--surface) 55%, var(--bg) 100%);
+      box-shadow: 0 20px 50px -25px rgba(var(--glow), .35), inset 0 1px 0 rgba(255,255,255,.04);
+      animation: rise-novo .6s ease both; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero > * { position: relative; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero-num { display: block; position: absolute; top: -14px; right: 12px; font-family: var(--serif); font-weight: 500; font-size: 9rem; line-height: 1; letter-spacing: -.04em; color: rgba(var(--glow), .1); pointer-events: none; user-select: none; animation: flutua-novo 9s ease-in-out infinite; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero.lido { border-color: var(--rule); background: var(--surface); box-shadow: none; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero.lido .hero-num { color: color-mix(in srgb, var(--text) 5%, transparent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero-data { margin: 0 0 20px; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero.lido .hero-data { color: var(--muted); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero-caps { margin: 0 0 28px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero-cap { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 3.1rem; line-height: 1.04; letter-spacing: -.02em; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero-cap.segundo { font-size: 1.25rem; font-weight: 400; letter-spacing: 0; color: var(--muted); margin-top: 12px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero-cap.segundo::before { content: "+ "; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .verso { margin: 0 0 28px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero .verso { padding-top: 20px; border-top: 1px dashed color-mix(in srgb, var(--accent) 38%, transparent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .verso-texto { display: block; font-family: var(--serif); font-size: 1.15rem; line-height: 1.55; max-width: 52ch; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero .verso-texto::before { content: "\201C"; display: block; height: .5em; margin-bottom: 8px; font-size: 3.2rem; line-height: .6; color: var(--accent); opacity: .85; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .verso-ref { display: block; margin-top: 8px; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero-btn { width: 100%; min-height: 52px; border-radius: 10px; border: 1px solid var(--accent-d); background: linear-gradient(180deg, var(--accent), var(--accent-d)); color: var(--ink); font-weight: 600; font-size: .95rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; box-shadow: 0 8px 22px -10px rgba(var(--glow), .6); transition: transform .15s ease; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero-btn:active { transform: scale(.98); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero.lido .hero-btn { background: transparent; box-shadow: none; color: var(--muted); border-color: var(--rule); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-size: .8rem; color: var(--muted); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .hero-meta:empty { display: none; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .link-atraso { background: none; border: none; padding: 0; color: var(--accent); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .secao-titulo { display: flex; align-items: center; gap: 14px; margin: 0 0 14px; font-size: .72rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .secao-titulo::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--rule), transparent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .calendario { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-bottom: 44px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .cal-sem { text-align: center; font-size: .7rem; color: var(--muted); padding-bottom: 4px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .cal-dia { position: relative; aspect-ratio: 1; border-radius: 10px; border: 1px solid var(--rule); background: var(--surface); color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; cursor: pointer; padding: 0; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .cal-dia.lido { background: var(--text); border-color: var(--text); color: var(--ink); font-weight: 600; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .cal-dia.atrasado { color: var(--text); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .cal-dia.atrasado::after { content: ""; position: absolute; top: 6px; right: 6px; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .cal-dia.hoje { color: var(--accent); font-weight: 600; border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 0 16px -2px rgba(var(--glow), .5); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .cal-dia.hoje.lido { background: var(--accent); color: var(--ink); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .lista { list-style: none; margin: 0; padding: 0; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .dia { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; column-gap: 8px; padding: 16px 12px; border-top: 1px solid transparent; border-bottom: 1px solid var(--rule); cursor: pointer; scroll-margin-top: 90px; transition: background .2s ease; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .dia:hover { background: color-mix(in srgb, var(--text) 4%, transparent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .dia.hoje { background: linear-gradient(90deg, rgba(var(--glow), .14), transparent 75%); border-bottom-color: transparent; box-shadow: inset 3px 0 0 var(--accent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .dia.hoje .cap-p { color: var(--accent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .dia.futuro .textos { opacity: .7; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .dia.lido .textos { opacity: .5; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .dia.lido .cap-p { text-decoration: line-through; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, var(--text) 40%, transparent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .check { width: 26px; height: 26px; border-radius: 6px; border: 1.5px solid color-mix(in srgb, var(--text) 32%, var(--bg)); background: transparent; color: transparent; display: grid; place-items: center; cursor: pointer; padding: 0; font-size: .72rem; transition: background .2s ease, border-color .2s ease, color .2s ease; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .dia.hoje .check { border-color: var(--accent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .check.checked { background: var(--text); border-color: var(--text); color: var(--ink); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .check.pop { animation: pop-novo .35s ease; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .dia.flash { animation: flash-novo 1.4s ease; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .textos { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .num { font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .tag-atraso { display: none; margin-left: 8px; color: var(--accent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .dia.atrasado .tag-atraso { display: inline; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .cap-p { font-family: var(--serif); font-weight: 500; font-size: 1.3rem; line-height: 1.15; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .cap-c { font-size: .88rem; color: var(--muted); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .ver { width: 40px; height: 40px; border-radius: 50%; border: none; background: transparent; color: var(--muted); cursor: pointer; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .ver:hover, html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .ver[aria-expanded="true"] { color: var(--accent); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .versiculo { grid-column: 2 / -1; margin: 12px 0 0; cursor: default; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .rodape { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: center; margin-top: 40px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .btn-quieto { background: none; border: none; color: var(--muted); font-size: .8rem; padding: 8px 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .btn-quieto:hover { color: var(--text); }
+html:is([data-theme="pergaminho"],[data-theme="madrugada"],[data-theme="oliveira"],[data-theme="advento"],[data-theme="contraste"],[data-theme="manha"],[data-theme="rosa"],[data-theme="mar"],[data-theme="grafite"]) .flutuante { position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 20px); transform: translateX(-50%); background: var(--text); color: var(--ink-flutuante, var(--bg)); border: none; border-radius: 999px; padding: 12px 20px; font-weight: 500; font-size: .85rem; box-shadow: 0 6px 20px rgba(0,0,0,.35); cursor: pointer; z-index: 30; }
+html[data-theme="contraste"] .hero, html[data-theme="contraste"] .hero.lido { box-shadow: none; border-color: var(--text); background: var(--bg); }
+html[data-theme="contraste"] .hero-num { display: none; }
+html[data-theme="contraste"] .cal-dia, html[data-theme="contraste"] .check { border-color: var(--text); }
+html[data-theme="contraste"] .dia.lido .textos { opacity: .75; }
+html[data-theme="contraste"] .dia.futuro .textos { opacity: 1; }
+
+
     /* ===== Animações e controles compartilhados por todos os temas ===== */
     .hero-num { display: none; }
     @keyframes entra-linha { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
@@ -471,7 +639,7 @@ html[data-theme="ambar"] .dia.lido .cap-p { text-decoration: line-through; text-
     .btn-tema { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--rule); background: transparent; color: var(--muted); cursor: pointer; display: grid; place-items: center; font-size: .85rem; transition: color .2s, border-color .2s, transform .4s; }
     .btn-tema:hover { color: var(--accent, var(--lamp)); border-color: currentColor; transform: rotate(25deg); }
 
-    dialog.tema { position: fixed; inset: auto 0 0 0; margin: 0 auto; width: min(100%, 640px); max-height: 90vh; border: 1px solid var(--rule); border-bottom: none; border-radius: 22px 22px 0 0; padding: 22px 20px calc(env(safe-area-inset-bottom, 0px) + 24px); background: color-mix(in srgb, var(--text) 5%, var(--bg)); color: var(--text); font-family: var(--sans); }
+    dialog.tema { position: fixed; inset: auto 0 0 0; margin: 0 auto; width: min(100%, 640px); max-height: 90vh; border: 1px solid var(--rule); border-bottom: none; border-radius: 22px 22px 0 0; padding: 22px 20px calc(env(safe-area-inset-bottom, 0px) + 24px); background: color-mix(in srgb, var(--text) 5%, var(--bg)); color: var(--text); font-family: var(--sans); overflow-y: auto; }
     dialog.tema[open] { animation: folha .35s cubic-bezier(.2,.8,.2,1); }
     dialog.tema::backdrop { background: rgba(0,0,0,.55); backdrop-filter: blur(3px); }
     dialog.tema h2 { margin: 0; font-family: var(--serif); font-size: 1.4rem; font-weight: 500; }
@@ -645,6 +813,15 @@ html[data-theme="ambar"] .dia.lido .cap-p { text-decoration: line-through; text-
       <button class="tema-op" type="button" data-tema="ambar" aria-pressed="false"><span class="tema-prev" style="--pb:#0c0c0d;--pc:#1a170f;--pa:#e6b858;--pd:#d9a441"></span><span><b>Âmbar</b><small>Brilho, textura e profundidade</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
       <button class="tema-op" type="button" data-tema="sobrio" aria-pressed="false"><span class="tema-prev" style="--pb:#0c0c0d;--pc:#1a1a19;--pa:#ebe7df;--pd:#d9a441"></span><span><b>Sóbrio</b><small>Editorial, preto neutro e um só destaque</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
       <button class="tema-op" type="button" data-tema="classico" aria-pressed="false"><span class="tema-prev" style="--pb:#0e1311;--pc:#161d1a;--pa:#86cba0;--pd:#e6b85c"></span><span><b>Clássico</b><small>Verde-sálvia e dourado, o visual original</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+      <button class="tema-op" type="button" data-tema="pergaminho" aria-pressed="false"><span class="tema-prev" style="--pb:#f3ead6;--pc:#fbf5e6;--pa:#2a2118;--pd:#8c4a1c"></span><span><b>Pergaminho</b><small>Claro e sépia, como papel de Bíblia antiga</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+      <button class="tema-op" type="button" data-tema="madrugada" aria-pressed="false"><span class="tema-prev" style="--pb:#0a0f1e;--pc:#121a31;--pa:#e6eaf5;--pd:#8fb4ff"></span><span><b>Madrugada</b><small>Azul-noite para ler antes de dormir</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+      <button class="tema-op" type="button" data-tema="oliveira" aria-pressed="false"><span class="tema-prev" style="--pb:#11130c;--pc:#1a1d12;--pa:#ece9d8;--pd:#b9c76b"></span><span><b>Oliveira</b><small>Verde-oliva e tons de terra</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+      <button class="tema-op" type="button" data-tema="advento" aria-pressed="false"><span class="tema-prev" style="--pb:#130b1d;--pc:#1c1229;--pa:#f0e9f8;--pd:#e6b858"></span><span><b>Advento</b><small>Roxo e dourado, perfeito para dezembro</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+      <button class="tema-op" type="button" data-tema="contraste" aria-pressed="false"><span class="tema-prev" style="--pb:#000;--pc:#0d0d0d;--pa:#fff;--pd:#ffd60a"></span><span><b>Alto contraste</b><small>Preto, branco e amarelo para máxima legibilidade</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+      <button class="tema-op" type="button" data-tema="manha" aria-pressed="false"><span class="tema-prev" style="--pb:#f5f6fa;--pc:#ffffff;--pa:#1b1f2e;--pd:#4338ca"></span><span><b>Manhã</b><small>Claro e limpo, branco com índigo</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+      <button class="tema-op" type="button" data-tema="rosa" aria-pressed="false"><span class="tema-prev" style="--pb:#170d12;--pc:#22141b;--pa:#f5e9ee;--pd:#f0a6bd"></span><span><b>Rosa-antigo</b><small>Rosa suave sobre vinho escuro</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+      <button class="tema-op" type="button" data-tema="mar" aria-pressed="false"><span class="tema-prev" style="--pb:#08141a;--pc:#0f1f27;--pa:#e3f1f3;--pd:#5fd0d0"></span><span><b>Mar</b><small>Azul-petróleo e verde-água</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+      <button class="tema-op" type="button" data-tema="grafite" aria-pressed="false"><span class="tema-prev" style="--pb:#161719;--pc:#1f2124;--pa:#eceef0;--pd:#c9d1db"></span><span><b>Grafite</b><small>Cinza neutro e discreto</small></span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
     </div>
   </dialog>
 
@@ -1017,12 +1194,13 @@ html[data-theme="ambar"] .dia.lido .cap-p { text-decoration: line-through; text-
     }
 
     // ---------- Temas ----------
-    const TEMAS = ["classico", "sobrio", "ambar"];
+    const TEMAS = ["classico", "sobrio", "ambar", "pergaminho", "madrugada", "oliveira", "advento", "contraste", "manha", "rosa", "mar", "grafite"];
+    const TEMA_COR = { classico: "#0e1311", sobrio: "#0c0c0d", ambar: "#0c0c0d", pergaminho: "#f3ead6", madrugada: "#0a0f1e", oliveira: "#11130c", advento: "#130b1d", contraste: "#000000", manha: "#f5f6fa", rosa: "#170d12", mar: "#08141a", grafite: "#161719" };
     function marcarTema() {
       const t = document.documentElement.dataset.theme;
       document.querySelectorAll(".tema-op").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tema === t)));
       const m = document.querySelector('meta[name="theme-color"]');
-      if (m) m.content = t === "classico" ? "#0e1311" : "#0c0c0d";
+      if (m) m.content = TEMA_COR[t] || "#0c0c0d";
     }
     function aplicarTema(id, origem) {
       if (!TEMAS.includes(id) || id === document.documentElement.dataset.theme) return;
